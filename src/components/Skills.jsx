@@ -7,7 +7,14 @@ const cards = [
         groups: [
             [
                 'SYSTEM DEVELOPMENT',
-                ['VSCode', 'NetBeans', 'Gemini', 'Claude', 'Vercel', 'Render']
+                [
+                    'VSCode',
+                    'NetBeans',
+                    'Gemini',
+                    'Claude',
+                    'Vercel',
+                    'Render'
+                ]
             ],
             [
                 'COLLABORATIVE TOOLS',
@@ -29,15 +36,27 @@ const cards = [
         groups: [
             [
                 'LANGUAGES',
-                ['JavaScript', 'Python', 'Dart']
+                [
+                    'JavaScript',
+                    'Python',
+                    'Dart'
+                ]
             ],
             [
                 'FRONT END INTERFACES',
-                ['React', 'HTML/CSS', 'Figma', 'Flutter']
+                [
+                    'React',
+                    'HTML/CSS',
+                    'Figma',
+                    'Flutter'
+                ]
             ],
             [
                 'DATABASES',
-                ['MySQL', 'MongoDB']
+                [
+                    'MySQL',
+                    'MongoDB'
+                ]
             ]
         ]
     },
@@ -47,18 +66,29 @@ const cards = [
         groups: [
             [
                 'BEGINNER',
-                ['Figma', 'Dart']
+                [
+                    'MySQL',
+                    'Figma',
+                    'Dart',
+                    'Flutter'
+                ]
             ],
             [
-                'INTERMEDIATE (Learning)',
+                'INTERMEDIATE',
                 [
-                    'Microsoft Word',
                     'Python',
-                    'React Native',
-                    'ReactJS',
                     'HTML/CSS',
+                    'JavaScript',
+                    'React',
+                    'MongoDB',
                     'GitHub',
-                    'MongoDB'
+                    'Microsoft Word',
+                    'VSCode',
+                    'NetBeans',
+                    'Vercel',
+                    'Render',
+                    'Gemini',
+                    'Claude'
                 ]
             ],
             [
@@ -66,8 +96,8 @@ const cards = [
                 [
                     'Canva',
                     'Microsoft Teams',
-                    'Discord',
-                    'Google Drive'
+                    'Google Drive',
+                    'Discord'
                 ]
             ]
         ]

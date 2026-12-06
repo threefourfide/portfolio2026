@@ -304,3 +304,61 @@ button svg {
     font-style: normal;
     letter-spacing: -0.04em;
 }
+/* Responsive skill tags */
+.skill .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.skill .tags span {
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+}
+
+.skill-grid {
+    align-items: stretch;
+}
+
+.skill {
+    min-width: 0;
+    height: auto;
+}
+/* Balanced knowledge and skills cards */
+@media (min-width: 1100px) {
+    .skill-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: stretch;
+        gap: 18px;
+    }
+}
+
+.skill {
+    min-width: 0;
+}
+
+.skill .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.skill .tags span {
+    font-size: 13px;
+    padding: 5px 11px;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+.skill .skill-group {
+    margin-top: 18px;
+}
+
+.skill .skill-group h4 {
+    margin-bottom: 8px;
+}
